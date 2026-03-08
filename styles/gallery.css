@@ -1,0 +1,326 @@
+/* =============================================
+   GALLERY PAGE CSS
+   Matches About Us design system exactly:
+   - Colors: #011425, #02223e, #333, #fff
+   - Typography: Times New Roman (titles), system serif (body)
+   - Spacing and container width conventions
+   ============================================= */
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin-top: 80px;
+    background-color: #fff;
+    color: #333;
+}
+
+/* ---------- Shared Context Block (mirrors aboutUs.css) ---------- */
+.context-con {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.context-con h4 {
+    font-weight: 400;
+    color: #02223e;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.context-con .title {
+    font-size: 36px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #011425;
+    line-height: 1.2;
+}
+
+.context-con .hr-div {
+    display: flex;
+    justify-content: center;
+}
+
+.context-con hr {
+    width: 40px;
+    border: none;
+    border-top: 1px solid #011425;
+}
+
+.context-con .context {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 30px;
+    color: #333;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* ---------- Page Hero Header ---------- */
+.gallery-hero {
+    padding: 60px 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.gallery-hero .context-con {
+    padding: 0;
+    max-width: 680px;
+}
+
+/* ---------- Filter Tabs ---------- */
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 30px;
+}
+
+.filters-inner {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid #c5cdd4;
+    color: #02223e;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    padding: 9px 22px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.filter-btn:hover {
+    background: #011425;
+    color: #fff;
+    border-color: #011425;
+}
+
+.filter-btn.active {
+    background: #011425;
+    color: #fff;
+    border-color: #011425;
+}
+
+/* ---------- Gallery Grid ---------- */
+.gallery-section {
+    padding: 10px 20px 60px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* ---------- Gallery Item ---------- */
+.gallery-item {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(1, 20, 37, 0.08);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.gallery-item.hidden {
+    display: none;
+}
+
+/* Image wrapper handles the hover zoom + overlay */
+.gallery-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f0f3f5;
+    cursor: pointer;
+}
+
+/* ---------- Placeholder (replaces real <img> until assets are ready) ---------- */
+.placeholder-img {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e8edf1 0%, #d4dce3 100%);
+    transition: transform 0.45s ease;
+}
+
+.placeholder-img i {
+    font-size: 48px;
+    color: #9baab6;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Zoom effect on hover */
+.gallery-img-wrap:hover .placeholder-img,
+.gallery-img-wrap:hover img {
+    transform: scale(1.07);
+}
+
+/* When real images replace placeholders */
+.gallery-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+/* ---------- Hover Overlay ---------- */
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(1, 20, 37, 0.55);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    border-radius: 8px;
+}
+
+.gallery-img-wrap:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.overlay-label {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #fff;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+}
+
+.overlay-sub {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.65);
+    margin-top: 4px;
+}
+
+/* ---------- Bottom CTA (mirrors .second-main-context) ---------- */
+.gallery-cta {
+    padding: 60px 20px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid #e8edf1;
+    margin-top: 20px;
+}
+
+.gallery-cta .context-con {
+    padding: 0;
+    max-width: 680px;
+}
+
+/* ============================================================
+   RESPONSIVE — Tablet (600px+): 2 columns
+   ============================================================ */
+@media (min-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* tall items span 2 rows, wide items span 2 cols */
+    .gallery-item.tall {
+        grid-row: span 2;
+    }
+
+    .gallery-item.tall .gallery-img-wrap {
+        height: 100%;
+        min-height: 240px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE — Desktop (980px+): 3 columns
+   ============================================================ */
+@media (min-width: 980px) {
+    body {
+        margin-top: 75px;
+    }
+
+    .gallery-hero {
+        padding: 80px 20px 30px;
+    }
+
+    .gallery-hero .context-con .title {
+        font-size: 48px;
+    }
+
+    .gallery-section {
+        padding: 10px 40px 80px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .gallery-item.wide {
+        grid-column: span 2;
+    }
+
+    .gallery-item.wide .gallery-img-wrap {
+        height: 260px;
+    }
+
+    .gallery-item.tall {
+        grid-row: span 2;
+    }
+
+    .gallery-item.tall .gallery-img-wrap {
+        height: 100%;
+        min-height: 260px;
+    }
+
+    .gallery-img-wrap {
+        height: 260px;
+    }
+
+    .context-con .context {
+        font-size: 15px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE — Large (1200px+)
+   ============================================================ */
+@media (min-width: 1200px) {
+    .gallery-grid {
+        gap: 24px;
+    }
+
+    .gallery-img-wrap {
+        height: 300px;
+    }
+
+    .gallery-item.wide .gallery-img-wrap {
+        height: 300px;
+    }
+}

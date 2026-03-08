@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Shop — Fordon Gears</title>
+    <link rel="stylesheet" href="../styles/shop.css">
+    <link rel="stylesheet" href="../styles/navbar.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="icon" href="../imgs/cars/logo.png">
+</head>
+<body>
+
+    <div id="nav-placeholder"></div>
+
+    <main>
+
+        <!-- ── Hero ── -->
+        <section class="shop-hero" style="margin-top: 30px;">
+            <div class="context-con">
+                <h4>FORDON GEARS STORE</h4>
+                <div class="title">Shop Now</div>
+                <div class="hr-div"><hr></div>
+                <div class="context">
+                    Browse our curated selection of premium vehicles, motorcycles,
+                    and accessories — all backed by the Fordon Gears quality promise.
+                </div>
+            </div>
+        </section>
+
+        <!-- ── Search + Filter Bar ── -->
+        <section class="shop-controls">
+            <div class="shop-controls-inner">
+
+                <div class="search-wrap">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products…">
+                </div>
+
+                <div class="filters-inner">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="cars">Cars</button>
+                    <button class="filter-btn" data-filter="motorcycles">Motorcycles</button>
+                    <button class="filter-btn" data-filter="accessories">Accessories</button>
+                </div>
+
+                <div class="sort-wrap">
+                    <select class="sort-select" id="sortSelect">
+                        <option value="default">Sort: Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                        <option value="name">Name: A–Z</option>
+                    </select>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ── Results Count ── -->
+        <div class="results-bar">
+            <div class="results-inner">
+                <span id="resultsCount">Showing 12 products</span>
+            </div>
+        </div>
+
+        <!-- ── Product Grid ── -->
+        <section class="shop-section">
+            <div class="product-grid" id="productGrid">
+
+                <!-- Product Card Template (12 items) -->
+                <!-- CARS -->
+                <div class="product-card" data-category="cars" data-price="85000" data-name="Apex GT Coupe">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <div class="product-badge">Featured</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cars</span>
+                        <h3 class="product-name">Apex GT Coupe</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(24)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$85,000</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="motorcycles" data-price="18500" data-name="Storm Rider 600">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-motorcycle"></i>
+                        </div>
+                        <div class="product-badge new-badge">New</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Motorcycles</span>
+                        <h3 class="product-name">Storm Rider 600</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(61)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$18,500</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="249" data-name="Carbon Fiber Helmet">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-helmet-safety"></i>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-name">Carbon Fiber Helmet</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(38)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$249</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cars" data-price="120000" data-name="Vellum S-Class Sedan">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <div class="product-badge">Featured</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cars</span>
+                        <h3 class="product-name">Vellum S-Class Sedan</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(17)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$120,000</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="89" data-name="Precision Dash Cam">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <div class="product-badge sale-badge">Sale</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-name">Precision Dash Cam</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(52)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-group">
+                                <span class="product-price">$89</span>
+                                <span class="product-price-old">$129</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="motorcycles" data-price="32000" data-name="Cruiser X Midnight">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-road"></i>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Motorcycles</span>
+                        <h3 class="product-name">Cruiser X Midnight</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(29)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$32,000</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cars" data-price="47500" data-name="Urban Drift Hatchback">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </div>
+                        <div class="product-badge new-badge">New</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cars</span>
+                        <h3 class="product-name">Urban Drift Hatchback</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(11)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$47,500</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="599" data-name="Track Alloy Wheel Set">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-circle-dot"></i>
+                        </div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-name">Track Alloy Wheel Set</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(43)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$599</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="motorcycles" data-price="9800" data-name="Enduro Trail 250">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <div class="product-badge sale-badge">Sale</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Motorcycles</span>
+                        <h3 class="product-name">Enduro Trail 250</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(19)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-group">
+                                <span class="product-price">$9,800</span>
+                                <span class="product-price-old">$12,500</span>
+                            </div>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cars" data-price="210000" data-name="Phantom Luxury SUV">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="product-badge">Featured</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cars</span>
+                        <h3 class="product-name">Phantom Luxury SUV</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(8)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$210,000</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="159" data-name="Smart OBD Diagnostics">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="product-badge new-badge">New</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-name">Smart OBD Diagnostics</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(77)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$159</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="motorcycles" data-price="24500" data-name="Volt Electric Naked">
+                    <div class="product-img-wrap">
+                        <div class="placeholder-img">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <div class="product-badge new-badge">New</div>
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Motorcycles</span>
+                        <h3 class="product-name">Volt Electric Naked</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(33)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$24,500</span>
+                            <button class="add-to-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState" style="display:none;">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <p>No products found. Try a different search or filter.</p>
+            </div>
+        </section>
+
+        <!-- ── Trust Badges ── -->
+        <section class="trust-section">
+            <div class="trust-inner">
+                <div class="trust-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span class="trust-title">Certified Quality</span>
+                    <span class="trust-sub">All products inspected & verified</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <span class="trust-title">Easy Returns</span>
+                    <span class="trust-sub">30-day hassle-free returns</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <span class="trust-title">Expert Support</span>
+                    <span class="trust-sub">Our team is always here to help</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-lock"></i>
+                    <span class="trust-title">Secure Checkout</span>
+                    <span class="trust-sub">Safe & encrypted transactions</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── Bottom CTA ── -->
+        <section class="shop-cta">
+            <div class="context-con">
+                <div class="title">Can't Find What You Need?</div>
+                <div class="hr-div"><hr></div>
+                <div class="context">
+                    Our team is ready to source any vehicle or accessory for you.
+                    Get in touch and let Fordon Gears take care of the rest.
+                </div>
+                <div class="cta-btn-wrap">
+                    <a href="./contactUs.html" class="cta-btn">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── Cart Toast ── -->
+    <div class="cart-toast" id="cartToast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Added to cart!</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/navbar.js"></script>
+    <script>
+        // Fetch nav + footer
+        fetch('nav.html').then(r => r.text()).then(d => {
+            document.getElementById('nav-placeholder').innerHTML = d;
+        });
+        fetch('footer.html').then(r => r.text()).then(d => {
+            document.getElementById('footer-placeholder').innerHTML = d;
+        });
+
+        // ── Wishlist Toggle ──
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const icon = btn.querySelector('i');
+                icon.classList.toggle('fa-regular');
+                icon.classList.toggle('fa-solid');
+                icon.classList.toggle('wished');
+            });
+        });
+
+        // ── Add to Cart Toast ──
+        const toast = document.getElementById('cartToast');
+        document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 2200);
+            });
+        });
+
+        // ── Filter Logic ──
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        let currentFilter = 'all';
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentFilter = btn.dataset.filter;
+                applyFilters();
+            });
+        });
+
+        // ── Search Logic ──
+        document.getElementById('searchInput').addEventListener('input', applyFilters);
+
+        // ── Sort Logic ──
+        document.getElementById('sortSelect').addEventListener('change', applyFilters);
+
+        function applyFilters() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const sortVal = document.getElementById('sortSelect').value;
+            const grid = document.getElementById('productGrid');
+            const cards = Array.from(grid.querySelectorAll('.product-card'));
+
+            // Filter
+            let visible = cards.filter(card => {
+                const matchCat = currentFilter === 'all' || card.dataset.category === currentFilter;
+                const matchSearch = card.dataset.name.toLowerCase().includes(query);
+                card.style.display = matchCat && matchSearch ? '' : 'none';
+                return matchCat && matchSearch;
+            });
+
+            // Sort
+            if (sortVal === 'low') {
+                visible.sort((a, b) => +a.dataset.price - +b.dataset.price);
+            } else if (sortVal === 'high') {
+                visible.sort((a, b) => +b.dataset.price - +a.dataset.price);
+            } else if (sortVal === 'name') {
+                visible.sort((a, b) => a.dataset.name.localeCompare(b.dataset.name));
+            }
+
+            // Re-append in sorted order
+            visible.forEach(card => grid.appendChild(card));
+
+            // Results count & empty state
+            document.getElementById('resultsCount').textContent =
+                `Showing ${visible.length} product${visible.length !== 1 ? 's' : ''}`;
+            document.getElementById('emptyState').style.display =
+                visible.length === 0 ? 'flex' : 'none';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin-top: 80px;
+}
+
+img {
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    max-width: 100%;
+}
+
+main {
+    margin-top: 60px;
+}
+
+.context-con {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.context-con h4 {
+    font-weight: 400;
+    color: #02223e;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.context-con .title {
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #011425;
+    line-height: 1.2;
+}
+
+.context-con .hr-div {
+    display: flex;
+    justify-content: center;
+}
+
+.context-con hr {
+    width: 40px;
+    border: none;
+    border-top: 1px solid #011425;
+}
+
+.context-con .context {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 30px;
+    color: #333;
+}
+
+main .con-flex-vid {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+main .con-flex-vid .context-con {
+    order: 1;
+}
+
+main .con-flex-vid .vid-con {
+    order: 2;
+    width: 100%;
+    min-height: 260px;
+    max-height: 420px;
+    border-radius: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+main .con-flex-vid .vid-con video {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    max-height: 420px;
+    display: block;
+    object-fit: contain;   /* ← THE FIX */
+    object-position: center;
+    background: #000;
+}
+
+main .con-flex {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .con-flex .img-con img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+
+main .con-flex .vid-con {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #000;
+    min-height: 260px;
+}
+
+main .con-flex .vid-con video {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    display: block;
+    object-fit: contain; 
+    object-position: center;
+    background: #000;
+}
+
+main .second-main-context {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .second-main-context .context-con {
+    max-width: 760px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+main .second-main-context .context-con .hr-div {
+    justify-content: center;
+}
+
+.con-flex-imgs {
+    display: flex;
+    flex-direction: column;
+    max-height: 420px;
+    overflow: hidden;
+}
+
+.con-flex-imgs .img-con,
+.con-flex-imgs .img-con-2 {
+    overflow: hidden;
+    flex: 1;
+}
+
+.con-flex-imgs img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.con-flex-imgs img:hover {
+    transform: scale(1.2);
+}
+
+.con-flex-imgs .second-con-cars .img-con-flex {
+    display: flex;
+    margin-top: -7px;
+}
+
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (min-width: 768px) {
+    .con-flex-imgs {
+        flex-direction: row;
+        max-height: 400px;
+    }
+
+    .con-flex-imgs .img-con,
+    .con-flex-imgs .second-con-cars {
+        flex: 1;
+    }
+
+    .con-flex-imgs .second-con-cars .img-con-flex {
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 980px) {
+    body {
+        margin-top: 75px;
+    }
+
+    main {
+        margin-top: 0;
+    }
+
+    /* Hero video — side by side */
+    main .con-flex-vid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        margin-top: 60px;
+    }
+
+    main .con-flex-vid .context-con {
+        order: unset;
+        padding: 0 80px;
+        text-align: start;
+    }
+
+    main .con-flex-vid .context-con .hr-div {
+        justify-content: flex-start;
+    }
+
+    main .con-flex-vid .vid-con {
+        order: unset;
+        max-height: 520px;
+        border-radius: 8px;
+        margin: 10px;
+    }
+
+    main .con-flex-vid .vid-con video {
+        max-height: 520px;
+        min-height: 400px;
+    }
+
+    /* Standard two-column grid */
+    main .con-flex {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        max-width: 1300px;
+        margin: 20px auto;
+    }
+
+    main .con-flex.second-main-context {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        grid-template-columns: unset;
+    }
+
+    main .con-flex .img-con img {
+        height: 380px;
+        width: 100%;
+    }
+
+    main .con-flex .vid-con video {
+        min-height: 500px;
+    }
+
+    main .con-flex .context-con {
+        padding: 0 80px;
+        text-align: start;
+    }
+
+    main .con-flex .context-con .hr-div {
+        justify-content: flex-start;
+    }
+
+    /* Centered text sections */
+    main .second-main-context {
+        margin-top: 100px;
+        margin-bottom: 100px;
+        padding: 0 60px;
+    }
+
+    main .second-main-context .context-con .context {
+        font-size: 15px;
+    }
+
+    .context-con .context {
+        font-size: 15px;
+    }
+
+    .context-con .title {
+        font-size: 38px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .con-flex-imgs {
+        max-height: 600px;
+    }
+
+    main .con-flex .context-con,
+    main .con-flex-vid .context-con {
+        padding: 0 100px;
+    }
+}
+
+@media (min-width: 1520px) {
+    .con-flex-imgs {
+        max-height: 800px;
+    }
+
+    main .con-flex-vid .vid-con video,
+    main .con-flex .vid-con video {
+        min-height: 700px;
+        max-height: 700px;
+    }
+}
